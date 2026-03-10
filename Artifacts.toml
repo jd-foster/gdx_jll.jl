@@ -41,3 +41,11 @@ os = "linux"
     [[gdx.download]]
     sha256 = "e2eb86d6b08ecd7fed08eb103f369d085a2dd5b7d74868f71420feb17f9e4aaa"
     url = "https://github.com/jd-foster/gdx_jll.jl/releases/download/gdx-v7.11.19+0/gdx.v7.11.19.x86_64-linux-gnu.tar.gz"
+[[gdx]]
+arch = "x86_64"
+git-tree-sha1 = "51e2db5b3093760de0da90cf73c6a01911c8ef28"
+os = "windows"
+
+    [[gdx.download]]
+    sha256 = "d9340f378e2e336d5b9891383bc02f21736ee2073bc31bbbb43b0532ee019203"
+    url = "https://github.com/jd-foster/gdx_jll.jl/releases/download/gdx-v7.11.19+0/gdx.v7.11.19.x86_64-w64-mingw32.tar.gz"

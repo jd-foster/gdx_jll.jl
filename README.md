@@ -12,6 +12,7 @@ The tarballs for `gdx_jll.jl` have been built from these sources:
 
 * git repository: https://github.com/GAMS-dev/gdx.git (revision: `fd8c1292973885cb6f8b689208b81b33b1270f26`)
 * git repository: https://github.com/madler/zlib.git (revision: `216c70c020aa53f0c40920d155f808b6b59c9acb`)
+* files in directory, relative to originating `build_tarballs.jl`: `./bundled`
 
 ## Platforms
 
@@ -22,6 +23,7 @@ The tarballs for `gdx_jll.jl` have been built from these sources:
 * `Linux i686 {libc=glibc}` (`i686-linux-gnu`)
 * `macOS x86_64` (`x86_64-apple-darwin`)
 * `Linux x86_64 {libc=glibc}` (`x86_64-linux-gnu`)
+* `Windows x86_64` (`x86_64-w64-mingw32`)
 
 ## Products
 
